@@ -14,7 +14,9 @@ function init() {
 
 
 As the code says, you have to have an init() function in the start of your code. This is just for uhh.. purposes.
-<br />
+<br /><br />
 You also need to set the frame rate using the frameRate variable. You can set it to be any number you'd like. It is recommended to have 30 frames per second to have a smooth, undemanding, frame rate; that doesn't slow your computer down.
-<br />
+<br /><br />
 You need the initFrames(); function aswell to push the frame rate to the rest of the project, so you can dynamically change the frame rate mid-animation, and can be used for slow motion, or high-level projects.
+<br />
+yeet
