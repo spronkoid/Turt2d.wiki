@@ -4,7 +4,7 @@ The library works on top of P5JS as a turtle; a concept well known in basic prog
 An easy way to do this in Turt2D (lmao it sounds like turd) would be:
 -------------------------
 <br />
-```javascript
+```
 function init() {
   frameRate = 30; /* To make a set frame rate */
   initFrames(); /* To push the frame rate to the project */
