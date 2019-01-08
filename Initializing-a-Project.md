@@ -6,8 +6,8 @@ An easy way to do this in Turt2D (lmao it sounds like turd) would be: <br />
 
 ```
 function init() {
-  frameRate = 30; /*To make a set frame rate*/
-  initFrames();
+  frameRate = 30; /* To make a set frame rate */
+  initFrames(); /* To push fps to rest of project */
 }
 
 ```
