@@ -1,5 +1,3 @@
-# Initializing a Project
-<br />
 The library works on top of P5JS as a turtle; a concept well known in basic programming. It is a way to draw basic shapes and lines, using minimal code. But.. We need to create the turtle itself first.
 <br />
 An easy way to do this in Turt2D (lmao it sounds like turd) would be: <br />
